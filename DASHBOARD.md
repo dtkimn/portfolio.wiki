@@ -1,16 +1,16 @@
-#1. DATA QUALITY - TABLEAU
+# 1. DATA QUALITY - TABLEAU
 
-##1.1. Requirement
+## 1.1. Requirement
 
-###1.1.1. Description
+### 1.1.1. Description
 
-###1.1.2. ERD
+### 1.1.2. ERD
 
-####1.1.2.1. ERD
+#### 1.1.2.1. ERD
 
-####1.1.2.2. Data
+#### 1.1.2.2. Data
 
-###1.1.3. UI
+### 1.1.3. UI
 
 ##1.2. Create Dashboard
 
