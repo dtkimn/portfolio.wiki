@@ -31,7 +31,7 @@ DATA QUALITY - TABLEAU
 
 ## 1.2. ERD
 
-### 1.2.1 ERD
+### 1.2.1. ERD
 
 ![image](https://github.com/user-attachments/assets/a1e39247-bb9d-4cee-b6ef-be2da8eeef6c)
 
