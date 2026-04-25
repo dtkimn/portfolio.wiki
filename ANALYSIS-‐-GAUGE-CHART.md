@@ -142,7 +142,7 @@ Thứ tự sẽ hiển thị của từng “Calculated Field”.
 
 ### 2.2. Cases
 
-![image](https://github.com/user-attachments/assets/3595b653-a7a5-44a0-9f7f-07c500ef72e8)
+![image](https://github.com/user-attachments/assets/a62dc7c7-3837-4236-87de-c126b930361a)
 
 ### 2.3. Code
 
