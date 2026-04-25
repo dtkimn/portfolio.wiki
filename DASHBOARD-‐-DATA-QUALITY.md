@@ -1,8 +1,8 @@
-DATA QUALITY - TABLEAU
+#DATA QUALITY - TABLEAU
 
-# 1. Requirement
+## 1. Requirement
 
-## 1.1. Description
+### 1.1. Description
 
 | STT | LOẠI | ĐỐI TƯỢNG | KÝ HIỆU | MÔ TẢ |
 | :--- | :--- | :--- | :--- | :--- |
@@ -29,13 +29,13 @@ DATA QUALITY - TABLEAU
 | 21 | Chart | 7 ngày gần nhất || - Trục X: 7 ngày gần nhất trong khoảng @From -> @To <br> - Trục Y: Tỷ lệ thành công tại mục 10 <br> -  Mục tiêu: @KPI |
 | 22 | Chart | Schema || - Schema: TGDQ_DATA_QAL_RULE_Q. SCHM_CD <br> - Total: Mục 9 <br> - Success: Mục 10 <br> - Failed: Mục 11 <br> - Error: Mục 12 |
 
-## 1.2. ERD
+### 1.2. ERD
 
-### 1.2.1. ERD
+#### 1.2.1. ERD
 
 ![image](https://github.com/user-attachments/assets/a1e39247-bb9d-4cee-b6ef-be2da8eeef6c)
 
-### 1.2.2. Data
+#### 1.2.2. Data
 
 | STT | BẢNG | MÔ TẢ |
 | :--- | :--- | :--- |
@@ -43,19 +43,19 @@ DATA QUALITY - TABLEAU
 | 2 | [TGDQ_DATA_QAL_RULE_Q](https://github.com/dtkimn/portfolio/blob/main/research/dashboard/dataquality/dataset/TGDQ_DATA_QAL_RULE_Q.xlsx) | Lưu thông tin chi tiết các quy tắc kiểm tra |
 | 3 | [TGDQ_DATA_QAL_LOG_Q](https://github.com/dtkimn/portfolio/blob/main/research/dashboard/dataquality/dataset/TGDQ_DATA_QAL_LOG_Q.xlsx) | Lưu thông tin lịch sử kiểm tra |
 
-## 1.3. UI
+### 1.3. UI
 
-### 1.3.1. Dashboard
+#### 1.3.1. Dashboard
 
 ![image](https://github.com/user-attachments/assets/8f120b23-f598-4345-94a6-67d9052f711e)
 
-### 1.3.2. Component
+#### 1.3.2. Component
 
 ![image](https://github.com/user-attachments/assets/a237784b-94f5-491f-862e-755b9b0c7039)
 
-# 2. Create Dashboard
+## 2. Create Dashboard
 
-## 2.1. Filter - Tính chất kiểm tra
+### 2.1. Filter - Tính chất kiểm tra
 :star: **Bước 1**: Tạo “Set” trường REF_DATA_NM.
 
 ![image](https://github.com/user-attachments/assets/b333ad49-b133-4237-8dce-3c3fe5583f04)
@@ -68,7 +68,7 @@ DATA QUALITY - TABLEAU
 
 ![image](https://github.com/user-attachments/assets/d03e1d97-7282-48b8-ac83-84df7d919a38)
 
-## 2.2. Filter - Thời gian từ
+### 2.2. Filter - Thời gian từ
 
 :star: **Bước 1**: Tạo “Calculated Field” @MIN_DATE của trường LOG_TM.
 
@@ -86,7 +86,7 @@ DATA QUALITY - TABLEAU
 
 ![image](https://github.com/user-attachments/assets/31370ec9-c8d3-4564-b60e-8cde304e5356)
 
-## 2.3. Filter - Thời gian đến
+### 2.3. Filter - Thời gian đến
 
 :star: **Bước 1**: Tạo “Calculated Field” @MAX_DATE của trường LOG_TM.
 
@@ -104,7 +104,7 @@ DATA QUALITY - TABLEAU
 
 ![image](https://github.com/user-attachments/assets/41cc9d16-53e3-4625-bfee-ae8ee33e8355)
 
-## 2.4. Filter - Thống kê báo cáo
+### 2.4. Filter - Thống kê báo cáo
 
 :star: **Bước 1**: Tạo “Parameter” REPORT_TYPE.
 
@@ -133,7 +133,7 @@ END
 
 ![image](https://github.com/user-attachments/assets/57bbf115-af5a-4640-9ef9-ff4d12673f1d)
 
-## 2.5. Label - Tổng kiểm tra
+### 2.5. Label - Tổng kiểm tra
 
 :star: **Bước 1**: Tạo “Callculated Field” TOTAL_CHECKS của trường DATA_QAL_RULE_CD. Là tổng số câu lệnh kiểm tra.
 
@@ -188,7 +188,7 @@ IFNULL([TOTAL_CHECKS] / NULLIF([TOTAL_CHECKS], 0), 0)
 | 4 | Measure Values AGG(PCT_TOTAL_CHECKS) | Hiển thị giá trị của PCT_TOTAL_CHECKS |
 | 5 | Measure Values (Text) | Sửa chữ |
 
-## 2.6. Label - Thành công
+### 2.6. Label - Thành công
 
 :star: **Bước 1**: Tạo “Callculated Field” TOTAL_SUCCESSFUL_CHECKS của trường DATA_QAL_RULE_CD và lấy trạng thái thành công từ trường VLD_STS. Là tổng số câu lệnh kiểm tra thành công.
 
@@ -243,7 +243,7 @@ IFNULL([TOTAL_SUCCESSFUL_CHECKS] / NULLIF([TOTAL_CHECKS], 0), 0)
 | 4 | Measure Values AGG(PCT_TOTAL_SUCCESSFUL_CHECKS) | Hiển thị giá trị của PCT_TOTAL_SUCCESSFUL_CHECKS |
 | 5 | Measure Values (Text) | Sửa chữ |
 
-## 2.7. Label - Thất bại
+### 2.7. Label - Thất bại
 
 :star: **Bước 1**: Tạo “Callculated Field” TOTAL_FAILED_CHECKS của trường DATA_QAL_RULE_CD và lấy trạng thái thất bại từ trường VLD_STS. Là tổng số câu lệnh kiểm tra thất bại.
 
@@ -298,7 +298,7 @@ IFNULL([TOTAL_FAILED_CHECKS] / NULLIF([TOTAL_CHECKS], 0), 0)
 | 4 | Measure Values AGG(PCT_FAILED_CHECKS) | Hiển thị giá trị của PCT_FAILED_CHECKS |
 | 5 | Measure Values (Text) | Sửa chữ |
 
-## 2.8. Label - Lỗi
+### 2.8. Label - Lỗi
 
 :star: **Bước 1**: Tạo “Callculated Field” TOTAL_ERROR_CHECKS của trường DATA_QAL_RULE_CD và lấy trạng thái lỗi từ trường VLD_STS. Là tổng số câu lệnh kiểm tra lỗi.
 
@@ -353,7 +353,7 @@ IFNULL([TOTAL_ERROR_CHECKS] / NULLIF([TOTAL_CHECKS], 0), 0)
 | 4 | Measure Values AGG(PCT_ERROR_CHECKS) | Hiển thị giá trị của PCT_ERROR_CHECKS |
 | 5 | Measure Values (Text) | Sửa chữ |
 
-## 2.9. Gauge Chart - Mục tiêu
+### 2.9. Gauge Chart - Mục tiêu
 
 *Chi tiết tại phụ lục mục Gauge Chart.*
 
@@ -743,7 +743,7 @@ END
 | 9 | TOTAL_CHECKS (Calculated Field) | = 140/286 = 48.95 (%) |
 | 10 | KPI (Parameter) | = 40 (%) |
 
-## 2.10. Donut Chart - Hợp lệ
+### 2.10. Donut Chart - Hợp lệ
 
 :star: **Bước 1**: Tạo 2 “Pie”, chọn “Dual Axis” để gộp 2 đường tròn thành một.
 
@@ -801,7 +801,7 @@ COUNT(
 | 6 | AGG(TOTAL_STATUSES) (AGG(sum(0))) (Text) (từ trên xuống, đầu tiên) | Hiển thị text của từng trạng thái theo giá trị của TOTAL_STATUSES |
 | 7 | AGG(TOTAL_STATUSES) (AGG(sum(0))) (Text) (từ trên xuống, thứ hai) | Hiển thị giá trị của TOTAL_STATUSES |
 
-## 2.11. Donut Chart - Nhất quán
+### 2.11. Donut Chart - Nhất quán
 
 :star: **Bước 1**: Tạo 2 “Pie”, chọn “Dual Axis” để gộp 2 đường tròn thành một.
 
@@ -859,7 +859,7 @@ COUNT(
 | 6 | AGG(TOTAL_STATUSES) (AGG(sum(0))) (Text) (từ trên xuống, đầu tiên) | Hiển thị text của từng trạng thái theo giá trị của TOTAL_STATUSES |
 | 7 | AGG(TOTAL_STATUSES) (AGG(sum(0))) (Text) (từ trên xuống, thứ hai) | Hiển thị giá trị của TOTAL_STATUSES |
 
-## 2.12. Donut Chart - Toàn vẹn
+### 2.12. Donut Chart - Toàn vẹn
 
 :star: **Bước 1**: Tạo 2 “Pie”, chọn “Dual Axis” để gộp 2 đường tròn thành một.
 
@@ -918,7 +918,7 @@ COUNT(
 | 7 | AGG(TOTAL_STATUSES) (AGG(sum(0))) (Text) (từ trên xuống, thứ hai) | Hiển thị giá trị của TOTAL_STATUSES |
 
 
-## 2.13. Donut Chart - Duy nhất
+### 2.13. Donut Chart - Duy nhất
 
 :star: **Bước 1**: Tạo 2 “Pie”, chọn “Dual Axis” để gộp 2 đường tròn thành một.
 
@@ -976,7 +976,7 @@ COUNT(
 | 6 | AGG(TOTAL_STATUSES) (AGG(sum(0))) (Text) (từ trên xuống, đầu tiên) | Hiển thị text của từng trạng thái theo giá trị của TOTAL_STATUSES |
 | 7 | AGG(TOTAL_STATUSES) (AGG(sum(0))) (Text) (từ trên xuống, thứ hai) | Hiển thị giá trị của TOTAL_STATUSES |
 
-## 2.14. Donut Chart - Chính xác
+### 2.14. Donut Chart - Chính xác
 
 :star: **Bước 1**: Tạo 2 “Pie”, chọn “Dual Axis” để gộp 2 đường tròn thành một.
 
@@ -1034,7 +1034,7 @@ COUNT(
 | 6 | AGG(TOTAL_STATUSES) (AGG(sum(0))) (Text) (từ trên xuống, đầu tiên) | Hiển thị text của từng trạng thái theo giá trị của TOTAL_STATUSES |
 | 7 | AGG(TOTAL_STATUSES) (AGG(sum(0))) (Text) (từ trên xuống, thứ hai) | Hiển thị giá trị của TOTAL_STATUSES |
 
-## 2.15. Donut Chart - Đầy đủ
+### 2.15. Donut Chart - Đầy đủ
 
 :star: **Bước 1**: Tạo 2 “Pie”, chọn “Dual Axis” để gộp 2 đường tròn thành một.
 
@@ -1092,7 +1092,7 @@ COUNT(
 | 6 | AGG(TOTAL_STATUSES) (AGG(sum(0))) (Text) (từ trên xuống, đầu tiên) | Hiển thị text của từng trạng thái theo giá trị của TOTAL_STATUSES |
 | 7 | AGG(TOTAL_STATUSES) (AGG(sum(0))) (Text) (từ trên xuống, thứ hai) | Hiển thị giá trị của TOTAL_STATUSES |
 
-## 2.16. Donut Chart - Kịp thời
+### 2.16. Donut Chart - Kịp thời
 
 :star: **Bước 1**: Tạo 2 “Pie”, chọn “Dual Axis” để gộp 2 đường tròn thành một.
 
@@ -1150,7 +1150,7 @@ COUNT(
 | 6 | AGG(TOTAL_STATUSES) (AGG(sum(0))) (Text) (từ trên xuống, đầu tiên) | Hiển thị text của từng trạng thái theo giá trị của TOTAL_STATUSES |
 | 7 | AGG(TOTAL_STATUSES) (AGG(sum(0))) (Text) (từ trên xuống, thứ hai) | Hiển thị giá trị của TOTAL_STATUSES |
 
-## 2.17. Line Chart - Chất lượng dữ liệu 07 ngày gần nhất
+### 2.17. Line Chart - Chất lượng dữ liệu 07 ngày gần nhất
 
 :star: **Bước 1**: Tạo “Callculated Field” 7DAYS của trường LOG_TM. Là điều kiện hiển thị phần trăm kiểm tra thành công trong 7 ngày chỉnh sửa gần nhất trong đoạn từ FROM đến TO.
 
@@ -1289,7 +1289,7 @@ IFNULL([TOTAL_SUCCESSFUL_CHECKS] / NULLIF([TOTAL_CHECKS], 0), 0)
 | 5 | Thời gian từ (Parameter) | Giá trị FROM |
 | 6 | Thời gian đến (Parameter) | Giá trị TO |
 
-## 2.18. Bar Chart - Thống kê theo Schema
+### 2.18. Bar Chart - Thống kê theo Schema
 
 :star: **Bước 1**: Tạo “Callculated Field” TOTAL_STATUSES của trường DATA_QAL_RULE_CD và trường VLD_STS. Là tính tổng số lượt kiểm tra có trạng thái.
 
@@ -1357,11 +1357,11 @@ COUNT(
 | 6 | AGG(TOTAL_STATUSES) (AGG(AVG(1))) (Label) | Hiển thị giá trị Tổng số lượt kiểm tra theo trạng thái tương ứng |
 | 7 | VLD_STS (AGG(TOTAL_STATUSES)) (Color) | Hiển thị màu sắc của từng trạng thái theo cột trạng thái tương ứng |
 
-## 2.19. Box Dashboard
+### 2.19. Box Dashboard
 
 ![image](https://github.com/user-attachments/assets/854b8b91-562b-4d00-a486-cab0738e0bca)
 
-## 2.20. Header Dashboard
+### 2.20. Header Dashboard
 
 :star: **Bước 1**: Tạo “Calculated Field” @MAX_DATE của trường LOG_TM.
 
@@ -1379,15 +1379,15 @@ COUNT(
 | :--- | :--- | :--- |
 | 1 | @MAX_DATE (Text) | Hiển thị giá trị ngày gần nhất theo ngày chỉnh sửa |
 
-## 2.21. Dashboard
+### 2.21. Dashboard
 
 ![image](https://github.com/user-attachments/assets/d4e954b7-4389-4e1d-b3ad-416f8bf8a00e)
 
-# 3. Output
+## 3. Output
 
 [Link Tableau Public.](https://public.tableau.com/views/DASHBOARD_DATAQUALITY_DB-Nhungdtk/Dashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
-## 3.1. By year
+### 3.1. By year
 
 | STT | INPUT | INPUT VALUE |
 | :--- | :--- | :--- |
@@ -1398,7 +1398,7 @@ COUNT(
 
 ![image](https://github.com/user-attachments/assets/5f620092-cc1d-4195-a81f-bbb2d5f52db6)
 
-## 3.2. By month
+### 3.2. By month
 
 | STT | INPUT | INPUT VALUE |
 | :--- | :--- | :--- |
@@ -1409,7 +1409,7 @@ COUNT(
 
 ![image](https://github.com/user-attachments/assets/79ed90be-4e95-4669-919c-ba1f44ae66fc)
 
-## 3.3. By week
+### 3.3. By week
 
 | STT | INPUT | INPUT VALUE |
 | :--- | :--- | :--- |
@@ -1420,7 +1420,7 @@ COUNT(
 
 ![image](https://github.com/user-attachments/assets/b6467738-ef75-4337-83bf-c66fcfabe515)
 
-## 3.4. By date range
+### 3.4. By date range
 
 | STT | INPUT | INPUT VALUE |
 | :--- | :--- | :--- |
@@ -1431,7 +1431,7 @@ COUNT(
 
 ![image](https://github.com/user-attachments/assets/a4147eb6-e116-42b4-a963-ca9415d1afad)
 
-## 3.5. By inspection type
+### 3.5. By inspection type
 
 | STT | INPUT | INPUT VALUE |
 | :--- | :--- | :--- |
