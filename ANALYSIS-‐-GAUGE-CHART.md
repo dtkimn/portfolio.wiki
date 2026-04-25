@@ -2,7 +2,7 @@
 
 ## 1. Reference code
 
-### [1. Achieved >= 50%]
+### :star: [1. Achieved >= 50%]
 
 ```sql
 IF [PCT_TOTAL_SUCCESSFUL_CHECKS] = 0.5 AND [KPI] = 1 THEN 0
@@ -12,13 +12,13 @@ ELSEIF [PCT_TOTAL_SUCCESSFUL_CHECKS] > 0.5 AND [KPI] > 0.5 AND [KPI] < [PCT_TOTA
 ELSEIF [PCT_TOTAL_SUCCESSFUL_CHECKS] > 0.5 AND [KPI] >= [PCT_TOTAL_SUCCESSFUL_CHECKS] THEN [PCT_TOTAL_SUCCESSFUL_CHECKS] - 0.5 - 0.01
 END
 ```
-### [10. Target < 50%]
+### :star: [10. Target < 50%]
 
 ```sql
 IF [KPI] < 0.5 THEN 0.02 END
 ```
 
-### [11. Surplus < 50%]
+### :star: [11. Surplus < 50%]
 
 ```sql
 IF [PCT_TOTAL_SUCCESSFUL_CHECKS] < 0.5 AND [KPI] = [PCT_TOTAL_SUCCESSFUL_CHECKS] THEN 0
@@ -29,7 +29,7 @@ ELSE 0
 END
 ```
 
-### [12. Filler < 50%]
+### :star: [12. Filler < 50%]
 
 ```sql
 IF [PCT_TOTAL_SUCCESSFUL_CHECKS] < 0.5 AND [KPI] = [PCT_TOTAL_SUCCESSFUL_CHECKS] THEN 0.5 - [PCT_TOTAL_SUCCESSFUL_CHECKS] - 0.01
@@ -40,13 +40,13 @@ ELSEIF [PCT_TOTAL_SUCCESSFUL_CHECKS] < 0.5 AND [KPI] > 0.5 THEN 0.5 - [PCT_TOTAL
 END
 ```
 
-### [13. Left Target = 50%]
+### :star: [13. Left Target = 50%]
 
 ```sql
 IF [KPI] = 0.5 THEN -0.01 END
 ```
 
-### [2. Shortfall > 50%]
+### :star: [2. Shortfall > 50%]
 
 ```sql
 IF [PCT_TOTAL_SUCCESSFUL_CHECKS] = 1 AND [KPI] = 1 THEN 0
@@ -57,19 +57,19 @@ ELSEIF [PCT_TOTAL_SUCCESSFUL_CHECKS] > 0.5 AND [KPI] > [PCT_TOTAL_SUCCESSFUL_CHE
 END
 ```
 
-### [3. Right Target = 50%]
+### :star: [3. Right Target = 50%]
 
 ```sql
 IF [KPI] = 0.5 THEN 0.01 END
 ```
 
-### [4. Target > 50% and <= 100%]
+### :star: [4. Target > 50% and <= 100%]
 
 ```sql
 IF [KPI] > 0.5 AND [KPI] <= 1 THEN 0.02 END
 ```
 
-### [5. Surplus >= 50%]
+### :star: [5. Surplus >= 50%]
 
 ```sql
 IF [PCT_TOTAL_SUCCESSFUL_CHECKS] = 0.5 AND [KPI] = 0.5 THEN 0
@@ -80,7 +80,7 @@ ELSEIF [PCT_TOTAL_SUCCESSFUL_CHECKS] > 0.5 AND [KPI] = 0.5 THEN [PCT_TOTAL_SUCCE
 END
 ```
 
-### [6. Filler > 50%]
+### :star: [6. Filler > 50%]
 
 ```sql
 IF [PCT_TOTAL_SUCCESSFUL_CHECKS] <= .5 AND [KPI] = 1 THEN 0
@@ -99,13 +99,13 @@ ELSE 0
 END
 ```
 
-### [7. Bottom Invisible Half]
+### :star: [7. Bottom Invisible Half]
 
 ```sql
 MIN(1)
 ```
 
-### [8. Achieved < 50%]
+### :star: [8. Achieved < 50%]
 
 ```sql
 IF [PCT_TOTAL_SUCCESSFUL_CHECKS] = 1 AND [KPI] = 1 THEN 0.5
@@ -123,7 +123,7 @@ ELSEIF [PCT_TOTAL_SUCCESSFUL_CHECKS] > 0.5 AND [KPI] > 0.5 THEN 0.5
 END
 ```
 
-### [9. Shortfall < 50%]
+### :star: [9. Shortfall < 50%]
 
 ```sql
 -- Only appear if Value < 50% and Target < 50%
@@ -146,7 +146,7 @@ Thứ tự sẽ hiển thị của từng “Calculated Field”.
 
 ### 2.3. Code
 
-#### [01_ACHIVED_20]
+#### :star: [01_ACHIVED_20]
 
 ```sql
 IF [PCT_TOTAL_SUCCESSFUL_CHECKS] > 0.5 AND [PCT_TOTAL_SUCCESSFUL_CHECKS] < 1 
@@ -180,7 +180,7 @@ ELSE 0
 END
 ```
 
-#### [02_FILLER_21]
+#### :star: [02_FILLER_21]
 
 ```sql
 IF ([PCT_TOTAL_SUCCESSFUL_CHECKS] >= 0 AND [PCT_TOTAL_SUCCESSFUL_CHECKS] <= 0.5) AND ([KPI] >= 0 AND [KPI] < 0.5) 
@@ -211,7 +211,7 @@ ELSE 0
 END
 ```
 
-#### [03_TARGET_20]
+#### :star: [03_TARGET_20]
 
 ```sql
 IF ([PCT_TOTAL_SUCCESSFUL_CHECKS] >= 0 AND [PCT_TOTAL_SUCCESSFUL_CHECKS] <= 1) AND [KPI] = 0.5 
@@ -224,7 +224,7 @@ ELSE 0
 END
 ```
 
-#### [04_SURPLUS_20]
+#### :star: [04_SURPLUS_20]
 
 ```sql
 IF [KPI] > 0.5 AND [KPI] < 1 
@@ -240,7 +240,7 @@ ELSE 0
 END
 ```
 
-#### [05_FILLER_22]
+#### :star: [05_FILLER_22]
 
 ```sql
 IF [KPI] = 0.5 AND ([PCT_TOTAL_SUCCESSFUL_CHECKS] >= 0 AND [PCT_TOTAL_SUCCESSFUL_CHECKS] < 1) 
@@ -265,13 +265,13 @@ ELSE 0
 END
 ```
 
-#### [06_BOTTOM]
+#### :star: [06_BOTTOM]
 
 ```sql
 MIN(1)
 ```
 
-#### [07_ACHIVED_10]
+#### :star: [07_ACHIVED_10]
 
 ```sql
 IF ([PCT_TOTAL_SUCCESSFUL_CHECKS] > 0.5 AND [PCT_TOTAL_SUCCESSFUL_CHECKS] <= 1) AND ([KPI] = 0 OR ([KPI] > 0.5 AND [KPI] <= 1)) 
@@ -307,7 +307,7 @@ ELSE 0
 END
 ```
 
-#### [08_FILLER_11]
+#### :star: [08_FILLER_11]
 
 ```sql
 IF [PCT_TOTAL_SUCCESSFUL_CHECKS] = 0 
@@ -338,7 +338,7 @@ ELSE 0
 END
 ```
 
-#### [09_TARGET_10]
+#### :star: [09_TARGET_10]
 
 ```sql
 IF [PCT_TOTAL_SUCCESSFUL_CHECKS] >= 0 AND [PCT_TOTAL_SUCCESSFUL_CHECKS] <= 1 
@@ -354,7 +354,7 @@ ELSE 0
 END
 ```
 
-#### [10_SURPLUS_10]
+#### :star: [10_SURPLUS_10]
 
 ```sql
 IF [KPI] > 0 AND [KPI] < 0.5 
@@ -370,7 +370,7 @@ ELSE 0
 END
 ```
 
-#### [11_FILLER_12]
+#### :star: [11_FILLER_12]
 
 ```sql
 IF [PCT_TOTAL_SUCCESSFUL_CHECKS] = 0 AND ([KPI] > 0 AND [KPI] < 0.5) 
