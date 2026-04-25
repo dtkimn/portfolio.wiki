@@ -47,11 +47,11 @@
 
 #### Dashboard
 
-<img width="2256" height="1459" alt="Image" src="https://github.com/user-attachments/assets/8f120b23-f598-4345-94a6-67d9052f711e" />
+![image](https://github.com/user-attachments/assets/8f120b23-f598-4345-94a6-67d9052f711e)
 
 #### Component
 
-<img width="2256" height="483" alt="Image" src="https://github.com/user-attachments/assets/a237784b-94f5-491f-862e-755b9b0c7039" />
+![image](https://github.com/user-attachments/assets/a237784b-94f5-491f-862e-755b9b0c7039)
 
 ## 1.2. Create Dashboard
 
