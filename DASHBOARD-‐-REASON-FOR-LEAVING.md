@@ -9,7 +9,7 @@
 | STT | LOẠI | ĐỐI TƯỢNG | KÝ HIỆU | MÔ TẢ |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | Treemap | Biểu đồ thời gian làm việc tại từng đơn vị || Thời gian làm việc tại từng đơn vị: <br> - Mã đơn vị <br> - Tổng số ngày làm việc |
-| 2 | Stacked Bar Chart | Thời gian làm việc tại từng đơn vị theo thời gian: <br> - Từ tháng - Đến tháng làm việc tại từng đơn vị <br> - Mã đơn vị <br> - Tổng số ngày làm việc |
+| 2 | Stacked Bar Chart | Biểu đồ thời gian làm việc tại từng đơn vị || Thời gian làm việc tại từng đơn vị theo thời gian: <br> - Từ tháng - Đến tháng làm việc tại từng đơn vị <br> - Mã đơn vị <br> - Tổng số ngày làm việc |
 | 3 | Radar Chart | Biểu đồ công việc được thực hiện tại từng đơn vị | NGV | Thang điểm từ 0 đến 5 theo từng khía cạnh: <br> - 1: Được nghiên cứu <br> - 2: Được thực hiện <br> - 3: Được nhận xét <br> - 4: Được sáng tạo <br> - 5: Được học <br> - 6: Là ITBA/DA |
 | 4 | Radar Chart | Biểu đồ công việc được thực hiện tại từng đơn vị | MOBIFONE IT | Thang điểm từ 0 đến 5 theo từng khía cạnh: <br> - 1: Được nghiên cứu <br> - 2: Được thực hiện <br> - 3: Được nhận xét <br> - 4: Được sáng tạo <br> - 5: Được học <br> - 6: Là ITBA/DA |
 | 5 | Radar Chart | Biểu đồ công việc được thực hiện tại từng đơn vị | TOPCV | Thang điểm từ 0 đến 5 theo từng khía cạnh: <br> - 1: Được nghiên cứu <br> - 2: Được thực hiện <br> - 3: Được nhận xét <br> - 4: Được sáng tạo <br> - 5: Được học <br> - 6: Là ITBA/DA |
