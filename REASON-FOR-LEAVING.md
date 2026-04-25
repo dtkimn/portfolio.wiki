@@ -41,6 +41,8 @@ BI tool - Microsoft Power BI.
 
 ### 1.2. UI
 
+[Link Canva.](https://canva.link/8zbh3mifo192743)
+
 ![image](https://github.com/user-attachments/assets/b4246651-f827-45fc-ac3b-fb6301fd3616)
 
 ## 2. Create Dashboard
