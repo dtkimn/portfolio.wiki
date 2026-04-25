@@ -1,4 +1,8 @@
-# GAUGE CHART - TABLEAU
+![image](https://github.com/user-attachments/assets/404b2cc5-ca80-452e-b808-d8c162c90408)
+
+# GAUGE CHART
+
+BI tool - Tableau.
 
 ## 1. Reference code
 
