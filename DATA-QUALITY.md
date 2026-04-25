@@ -51,6 +51,8 @@ BI tool - Tableau.
 
 #### 1.3.1. Dashboard
 
+[Link Figma.](https://www.figma.com/design/BhvOUMSVDQV6jeAnB8oppu/DASHBOARD---DATA-QUALITY?node-id=0-1&t=eZ2mv9z6oOR2Xxtl-1)
+
 ![image](https://github.com/user-attachments/assets/8f120b23-f598-4345-94a6-67d9052f711e)
 
 #### 1.3.2. Component
