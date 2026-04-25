@@ -1,3 +1,5 @@
+![image](https://github.com/user-attachments/assets/26ffe4ae-2675-4d4d-b3d1-fb7c39f2df3f)
+
 # REASON FOR LEAVING - POWER BI
 
 ## 1. Requirement
