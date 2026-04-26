@@ -8,7 +8,7 @@ BI tool - Microsoft Power BI.
 ### 1.1. Description
 
 | STT | LOẠI | ĐỐI TƯỢNG | KÝ HIỆU | MÔ TẢ |
-| :--- | :--- | :--- | :--- | :--- |
+| :---: | :--- | :--- | :--- | :--- |
 | 1 | Treemap | Biểu đồ thời gian làm việc tại từng đơn vị || Thời gian làm việc tại từng đơn vị: <br> - Mã đơn vị <br> - Tổng số ngày làm việc |
 | 2 | Stacked Bar Chart | Biểu đồ thời gian làm việc tại từng đơn vị || Thời gian làm việc tại từng đơn vị theo thời gian: <br> - Từ tháng - Đến tháng làm việc tại từng đơn vị <br> - Mã đơn vị <br> - Tổng số ngày làm việc |
 | 3 | Radar Chart | Biểu đồ công việc được thực hiện tại từng đơn vị | NGV | Thang điểm từ 0 đến 5 theo từng khía cạnh: <br> - 1: Được nghiên cứu <br> - 2: Được thực hiện <br> - 3: Được nhận xét <br> - 4: Được sáng tạo <br> - 5: Được học <br> - 6: Là ITBA/DA |
@@ -35,7 +35,7 @@ BI tool - Microsoft Power BI.
 #### 1.2.2. Data
 
 | STT | BẢNG | MÔ TẢ |
-| :--- | :--- | :--- |
+| :---: | :--- | :--- |
 | 1 | [REASON FOR LEAVING](https://github.com/dtkimn/portfolio/blob/main/research/dashboard/reasonforleaving/dataset/REASON%20FOR%20LEAVING.xlsx) | Gồm thông tin 3 bảng: <br> **COMPANY**: Lưu thông tin công ty <br> **REFERENCE**: Lưu thông tin các khía cạnh <br> **SCORE**: Lưu thông tin điểm khía cạnh từng công ty |
 
 ### 1.2. UI
@@ -49,7 +49,7 @@ BI tool - Microsoft Power BI.
 #### 1.2.2. Insight
 
 | STT | BIỂU ĐỒ | INSIGHT | < 30T | >= 30T |
-| :--- | :--- | :--- | :---: | :---: |
+| :---: | :--- | :--- | :---: | :---: |
 | 1 | [1] Biểu đồ thời gian làm việc tại từng đơn vị | Xu hướng thời gian làm việc tại một nơi tăng dần từ 2022 - 2026 | | |
 | 2 | [2] Biểu đồ công việc được thực hiện tại từng đơn vị | Xu hướng tìm kiếm nơi có thể học được và trau dồi kỹ năng chuyên môn | X | |
 | 3 | [2] Biểu đồ công việc được thực hiện tại từng đơn vị | 1. Công ty Cổ phần: Có lúc nhiều việc, sẽ có lúc chill chill nên thời gian chill chill này mình có thể học thêm một vài kỹ năng khác. <br> 2. Công ty trực thuộc Tập đoàn/Tổng công ty: Luôn luôn trong trạng thái làm không hết việc, công việc thì lặp đi lặp lại một kiểu. <br> :point_right: Khả năng mở rộng kiến thức ở Công ty Cổ phần nhiều hơn Công ty trực thuộc Tập đoàn/Tổng công ty. | X | |
