@@ -9,7 +9,7 @@ BI tool - Tableau.
 ### 1.1. Description
 
 | STT | LOẠI | ĐỐI TƯỢNG | KÝ HIỆU | MÔ TẢ |
-| :--- | :--- | :--- | :--- | :--- |
+| :---: | :--- | :--- | :--- | :--- |
 | 1 | Dashboard Title | Logo |||
 | 2 | Dashboard Title | Title || Text |
 | 3 | Dashboard Title | Ghi chú || Text + tham số ngày cập nhật gần nhất: Lấy max |
@@ -42,7 +42,7 @@ BI tool - Tableau.
 #### 1.2.2. Data
 
 | STT | BẢNG | MÔ TẢ |
-| :--- | :--- | :--- |
+| :---: | :--- | :--- |
 | 1 | [TBMD_REF_DATA_DTL_R](https://github.com/dtkimn/portfolio/blob/main/research/dashboard/dataquality/dataset/TBMD_REF_DATA_DTL_R.xlsx) | Lưu thông tin các tính chất kiểm tra |
 | 2 | [TGDQ_DATA_QAL_RULE_Q](https://github.com/dtkimn/portfolio/blob/main/research/dashboard/dataquality/dataset/TGDQ_DATA_QAL_RULE_Q.xlsx) | Lưu thông tin chi tiết các quy tắc kiểm tra |
 | 3 | [TGDQ_DATA_QAL_LOG_Q](https://github.com/dtkimn/portfolio/blob/main/research/dashboard/dataquality/dataset/TGDQ_DATA_QAL_LOG_Q.xlsx) | Lưu thông tin lịch sử kiểm tra |
@@ -189,7 +189,7 @@ IFNULL([TOTAL_CHECKS] / NULLIF([TOTAL_CHECKS], 0), 0)
 ![image](https://github.com/user-attachments/assets/cc1380b0-3ef4-4504-9b66-e601bd52dd84)
 
 | STT | LOẠI | MÔ TẢ |
-| :--- | :--- | :--- |
+| :---: | :--- | :--- |
 | 1 | Measure Names (Filters) | Lọc hiển thị 2 giá trị TOTAL_CHECKS và PCT_TOTAL_CHECKS |
 | 2 | Measure Names (Columns) | Hiển thị 2 giá trị TOTAL_CHECKS và PCT_TOTAL_CHECKS theo chiều ngang |
 | 3 | Measure Values AGG(TOTAL_CHECKS) | Hiển thị giá trị của TOTAL_CHECKS |
@@ -244,7 +244,7 @@ IFNULL([TOTAL_SUCCESSFUL_CHECKS] / NULLIF([TOTAL_CHECKS], 0), 0)
 ![image](https://github.com/user-attachments/assets/9e1b3545-c192-44eb-b928-fced70eb0d89)
 
 | STT | LOẠI | MÔ TẢ |
-| :--- | :--- | :--- |
+| :---: | :--- | :--- |
 | 1 | Measure Names (Filters) | Lọc hiển thị 2 giá trị TOTAL_SUCCESSFUL_CHECKS và PCT_TOTAL_SUCCESSFUL_CHECKS |
 | 2 | Measure Names (Columns) | Hiển thị 2 giá trị TOTAL_CHECKS và PCT_TOTAL_SUCCESSFUL_CHECKS theo chiều ngang |
 | 3 | Measure Values AGG(TOTAL_SUCCESSFUL_CHECKS) | Hiển thị giá trị của TOTAL_SUCCESSFUL_CHECKS |
@@ -299,7 +299,7 @@ IFNULL([TOTAL_FAILED_CHECKS] / NULLIF([TOTAL_CHECKS], 0), 0)
 ![image](https://github.com/user-attachments/assets/249a7156-daaa-460f-8277-e792a85b4f48)
 
 | STT | LOẠI | MÔ TẢ |
-| :--- | :--- | :--- |
+| :---: | :--- | :--- |
 | 1 | Measure Names (Filters) | Lọc hiển thị 2 giá trị TOTAL_FAILED_CHECKS và PCT_FAILED_CHECKS |
 | 2 | Measure Names (Columns) | Hiển thị 2 giá trị TOTAL_FAILED_CHECKS và PCT_FAILED_CHECKS theo chiều ngang |
 | 3 | Measure Values AGG(TOTAL_FAILED_CHECKS) | Hiển thị giá trị của TOTAL_FAILED_CHECKS |
@@ -354,7 +354,7 @@ IFNULL([TOTAL_ERROR_CHECKS] / NULLIF([TOTAL_CHECKS], 0), 0)
 ![image](https://github.com/user-attachments/assets/7d65adf3-dda2-41e8-a5b1-869bb6ed8b71)
 
 | STT | LOẠI | MÔ TẢ |
-| :--- | :--- | :--- |
+| :---: | :--- | :--- |
 | 1 | Measure Names (Filters) | Lọc hiển thị 2 giá trị TOTAL_ERROR_CHECKS và PCT_ERROR_CHECKS |
 | 2 | Measure Names (Columns) | Hiển thị 2 giá trị TOTAL_ERROR_CHECKS và PCT_ERROR_CHECKS theo chiều ngang |
 | 3 | Measure Values AGG(TOTAL_ERROR_CHECKS) | Hiển thị giá trị của TOTAL_ERROR_CHECKS |
@@ -741,7 +741,7 @@ END
 ![image](https://github.com/user-attachments/assets/d6fc3d5d-7e9c-4f78-abef-aa3beb179c10)
 
 | STT | LOẠI | MÔ TẢ |
-| :--- | :--- | :--- |
+| :---: | :--- | :--- |
 | 1 | Measure Names (Filters) | Lọc hiển thị 11 giá trị lần lượt gồm: 01_ACHIVED_20, 02_FILLER_21, 03_TARGET_20, 04_SURPLUS_20, 05_FILLER_22, 06_BOTTOM, 07_ACHIVED_10, 08_FILLER_11, 09_TARGET_10, 10_SURPLUS_10, 11_FILLER_12 |
 | 2 | AGG(sum(0)) (Rows) (từ trái sang, đầu tiên) | Hiển thị giá trị tính tổng là 0, tạo thành đường tròn to |
 | 3 | AGG(sum(0)) (Rows) (từ trái sang, thứ hai) | Hiển thị giá trị tính tổng là 0, tạo thành đường tròn nhỏ (chứa KPI) |
@@ -802,7 +802,7 @@ COUNT(
 ![image](https://github.com/user-attachments/assets/db508594-207d-43ba-bbb6-63e7055cc629)
 
 | STT | LOẠI | MÔ TẢ |
-| :--- | :--- | :--- |
+| :---: | :--- | :--- |
 | 1 | Measure Names (Filters) | Lọc hiển thị giá trị của TYPE_HOP_LE là loại Kiểm tra tính hợp lệ |
 | 2 | AGG(sum(0)) (Rows) (từ trái sang, đầu tiên) | Hiển thị giá trị tính tổng là 0, tạo thành đường tròn to |
 | 3 | AGG(sum(0)) (Rows) (từ trái sang, thứ hai) | Hiển thị giá trị tính tổng là 0, tạo thành đường tròn nhỏ (chứa tổng số lượt kiểm tra có trạng thái) |
@@ -860,7 +860,7 @@ COUNT(
 ![image](https://github.com/user-attachments/assets/81a98f5e-4f0b-4d81-8bc9-9f4e2a261e0c)
 
 | STT | LOẠI | MÔ TẢ |
-| :--- | :--- | :--- |
+| :---: | :--- | :--- |
 | 1 | Measure Names (Filters) | Lọc hiển thị giá trị của TYPE_HOP_LE là loại Kiểm tra tính nhất quán |
 | 2 | AGG(sum(0)) (Rows) (từ trái sang, đầu tiên) | Hiển thị giá trị tính tổng là 0, tạo thành đường tròn to |
 | 3 | AGG(sum(0)) (Rows) (từ trái sang, thứ hai) | Hiển thị giá trị tính tổng là 0, tạo thành đường tròn nhỏ (chứa tổng số lượt kiểm tra có trạng thái) |
@@ -918,7 +918,7 @@ COUNT(
 ![image](https://github.com/user-attachments/assets/776f0af4-db3f-4484-8ed6-36ae7d726e09)
 
 | STT | LOẠI | MÔ TẢ |
-| :--- | :--- | :--- |
+| :---: | :--- | :--- |
 | 1 | Measure Names (Filters) | Lọc hiển thị giá trị của TYPE_HOP_LE là loại Kiểm tra tính toàn vẹn |
 | 2 | AGG(sum(0)) (Rows) (từ trái sang, đầu tiên) | Hiển thị giá trị tính tổng là 0, tạo thành đường tròn to |
 | 3 | AGG(sum(0)) (Rows) (từ trái sang, thứ hai) | Hiển thị giá trị tính tổng là 0, tạo thành đường tròn nhỏ (chứa tổng số lượt kiểm tra có trạng thái) |
@@ -977,7 +977,7 @@ COUNT(
 ![image](https://github.com/user-attachments/assets/85d5d3a5-2b37-46bf-bdb6-3292eba9c50a)
 
 | STT | LOẠI | MÔ TẢ |
-| :--- | :--- | :--- |
+| :---: | :--- | :--- |
 | 1 | Measure Names (Filters) | Lọc hiển thị giá trị của TYPE_DUY_NHAT là loại Kiểm tra tính duy nhất |
 | 2 | AGG(sum(0)) (Rows) (từ trái sang, đầu tiên) | Hiển thị giá trị tính tổng là 0, tạo thành đường tròn to |
 | 3 | AGG(sum(0)) (Rows) (từ trái sang, thứ hai) | Hiển thị giá trị tính tổng là 0, tạo thành đường tròn nhỏ (chứa tổng số lượt kiểm tra có trạng thái) |
@@ -1035,7 +1035,7 @@ COUNT(
 ![image](https://github.com/user-attachments/assets/1932d50b-d142-4b96-8dbb-97bc58cb81f1)
 
 | STT | LOẠI | MÔ TẢ |
-| :--- | :--- | :--- |
+| :---: | :--- | :--- |
 | 1 | Measure Names (Filters) | Lọc hiển thị giá trị của TYPE_CHINH_XAC là loại Kiểm tra tính chính xác |
 | 2 | AGG(sum(0)) (Rows) (từ trái sang, đầu tiên) | Hiển thị giá trị tính tổng là 0, tạo thành đường tròn to |
 | 3 | AGG(sum(0)) (Rows) (từ trái sang, thứ hai) | Hiển thị giá trị tính tổng là 0, tạo thành đường tròn nhỏ (chứa tổng số lượt kiểm tra có trạng thái) |
@@ -1093,7 +1093,7 @@ COUNT(
 ![image](https://github.com/user-attachments/assets/13470c3c-85c6-46f6-bb04-97b2a497ff5f)
 
 | STT | LOẠI | MÔ TẢ |
-| :--- | :--- | :--- |
+| :---: | :--- | :--- |
 | 1 | Measure Names (Filters) | Lọc hiển thị giá trị của TYPE_DAY_DU là loại Kiểm tra tính đầy đủ |
 | 2 | AGG(sum(0)) (Rows) (từ trái sang, đầu tiên) | Hiển thị giá trị tính tổng là 0, tạo thành đường tròn to |
 | 3 | AGG(sum(0)) (Rows) (từ trái sang, thứ hai) | Hiển thị giá trị tính tổng là 0, tạo thành đường tròn nhỏ (chứa tổng số lượt kiểm tra có trạng thái) |
@@ -1151,7 +1151,7 @@ COUNT(
 ![image](https://github.com/user-attachments/assets/c1f97ab0-6505-4f89-af20-e7dbd2c68917)
 
 | STT | LOẠI | MÔ TẢ |
-| :--- | :--- | :--- |
+| :---: | :--- | :--- |
 | 1 | Measure Names (Filters) | Lọc hiển thị giá trị của TYPE_KIP_THOI là loại Kiểm tra tính kịp thời |
 | 2 | AGG(sum(0)) (Rows) (từ trái sang, đầu tiên) | Hiển thị giá trị tính tổng là 0, tạo thành đường tròn to |
 | 3 | AGG(sum(0)) (Rows) (từ trái sang, thứ hai) | Hiển thị giá trị tính tổng là 0, tạo thành đường tròn nhỏ (chứa tổng số lượt kiểm tra có trạng thái) |
@@ -1291,7 +1291,7 @@ IFNULL([TOTAL_SUCCESSFUL_CHECKS] / NULLIF([TOTAL_CHECKS], 0), 0)
 ![image](https://github.com/user-attachments/assets/66719154-c551-4560-b604-4e126e1bd121)
 
 | STT | LOẠI | MÔ TẢ |
-| :--- | :--- | :--- |
+| :---: | :--- | :--- |
 | 1 | 7DAYS (Filters) | Lọc hiển thị giá trị của 7DAYS theo điều kiện từ FROM đến TO |
 | 2 | DAY(LOG_TM) (Columns) | Hiển thị ngày chỉnh sửa gần nhất trên biểu đồ đường. Nằm trên trục hoành |
 | 3 | AGG(PCT_TOTAL_SUCCESSFUL_CHECKS) (Rows) | Hiển thị phần trăm lượt kiểm tra thành công trên biểu đồ đường. Nằm trên trục tung |
@@ -1358,7 +1358,7 @@ COUNT(
 ![image](https://github.com/user-attachments/assets/bd2f9e13-0631-41ce-bb54-697596baccba)
 
 | STT | LOẠI | MÔ TẢ |
-| :--- | :--- | :--- |
+| :---: | :--- | :--- |
 | 1 | VLD_STS (Columns) | Hiển thị từng trạng thái trong bảng theo cột gồm: Thất bại, thành công, lỗi |
 | 2 | AGG(AVG(1)) (Columns) | Hiển thị giá trị Gantt Bar trong cột trạng thái tương ứng |
 | 3 | AGG(TOTAL_STATUSES) (Columns) | Hiển thị giá trị Bar trong cột trạng thái tương ứng |
@@ -1386,7 +1386,7 @@ COUNT(
 ![image](https://github.com/user-attachments/assets/55ee6c35-45bf-4422-9c39-fa853e4cc27d)
 
 | STT | LOẠI | MÔ TẢ |
-| :--- | :--- | :--- |
+| :---: | :--- | :--- |
 | 1 | @MAX_DATE (Text) | Hiển thị giá trị ngày gần nhất theo ngày chỉnh sửa |
 
 ### 2.21. Dashboard
@@ -1400,7 +1400,7 @@ COUNT(
 ### 3.1. By year
 
 | STT | INPUT | INPUT VALUE |
-| :--- | :--- | :--- |
+| :---: | :--- | :--- |
 | 1 | Tính chất kiểm tra | Tất cả |
 | 2 | Thống kê báo cáo theo | Năm |
 | 3 | Thời gian từ | 01/01/2025 |
@@ -1411,7 +1411,7 @@ COUNT(
 ### 3.2. By month
 
 | STT | INPUT | INPUT VALUE |
-| :--- | :--- | :--- |
+| :---: | :--- | :--- |
 | 1 | Tính chất kiểm tra | Tất cả |
 | 2 | Thống kê báo cáo theo | Tháng |
 | 3 | Thời gian từ | 01/05/2025 |
@@ -1422,7 +1422,7 @@ COUNT(
 ### 3.3. By week
 
 | STT | INPUT | INPUT VALUE |
-| :--- | :--- | :--- |
+| :---: | :--- | :--- |
 | 1 | Tính chất kiểm tra | Tất cả |
 | 2 | Thống kê báo cáo theo | Tuần |
 | 3 | Thời gian từ | 26/05/2025 |
@@ -1433,7 +1433,7 @@ COUNT(
 ### 3.4. By date range
 
 | STT | INPUT | INPUT VALUE |
-| :--- | :--- | :--- |
+| :---: | :--- | :--- |
 | 1 | Tính chất kiểm tra | Tất cả |
 | 2 | Thống kê báo cáo theo | Tùy chọn ngày |
 | 3 | Thời gian từ | 11/05/2025 |
@@ -1444,7 +1444,7 @@ COUNT(
 ### 3.5. By inspection type
 
 | STT | INPUT | INPUT VALUE |
-| :--- | :--- | :--- |
+| :---: | :--- | :--- |
 | 1 | Tính chất kiểm tra | Kiểm tra tính hợp lý <br> Kiểm tra tính toàn vẹn <br> Kiểm tra tính duy nhất <br> Kiểm tra tính đầy đủ |
 | 2 | Thống kê báo cáo theo | Tùy chọn ngày |
 | 3 | Thời gian từ | 01/01/2025 |
