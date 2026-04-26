@@ -61,6 +61,8 @@ BI tool - Tableau.
 
 ## 2. Create Dashboard
 
+[DATA-QUALITY.twbx](https://github.com/dtkimn/portfolio/blob/main/research/dashboard/dataquality/DATA-QUALITY.twbx)
+
 ### 2.1. Filter - Tính chất kiểm tra
 :star: **Bước 1**: Tạo “Set” trường REF_DATA_NM.
 
@@ -361,7 +363,7 @@ IFNULL([TOTAL_ERROR_CHECKS] / NULLIF([TOTAL_CHECKS], 0), 0)
 
 ### 2.9. Gauge Chart - Mục tiêu
 
-*Chi tiết tại phụ lục mục Gauge Chart.*
+[Chi tiết phân tích Gauge Chart.](https://github.com/dtkimn/portfolio/wiki/GAUGE-CHART-%E2%80%90-TABLEAU)
 
 :star: **Bước 1**: Tạo 2 “Pie”, chọn “Dual Axis” để gộp 2 đường tròn thành một.
 
