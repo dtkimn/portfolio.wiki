@@ -48,7 +48,7 @@ BI tool - Microsoft Power BI.
 
 #### 1.2.2. Insight
 
-| STT | BIỂU ĐỒ | INSIGHT | DƯỚI 30T | TỪ TRÊN 30T |
+| STT | BIỂU ĐỒ | INSIGHT | < 30T | >= 30T |
 | :--- | :--- | :--- | :---: | :---: |
 | 1 | [1] Biểu đồ thời gian làm việc tại từng đơn vị | Xu hướng thời gian làm việc tại một nơi tăng dần từ 2022 - 2026 | | |
 | 2 | [2] Biểu đồ công việc được thực hiện tại từng đơn vị | Xu hướng tìm kiếm nơi có thể học được và trau dồi kỹ năng chuyên môn | X | |
