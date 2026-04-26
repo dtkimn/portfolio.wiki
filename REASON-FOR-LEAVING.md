@@ -38,14 +38,29 @@ BI tool - Microsoft Power BI.
 | :--- | :--- | :--- |
 | 1 | [REASON FOR LEAVING](https://github.com/dtkimn/portfolio/blob/main/research/dashboard/reasonforleaving/dataset/REASON%20FOR%20LEAVING.xlsx) | Gồm thông tin 3 bảng: <br> **COMPANY**: Lưu thông tin công ty <br> **REFERENCE**: Lưu thông tin các khía cạnh <br> **SCORE**: Lưu thông tin điểm khía cạnh từng công ty |
 
-
 ### 1.2. UI
+
+#### 1.2.1. UI
 
 [Link Canva.](https://canva.link/8zbh3mifo192743)
 
 ![image](https://github.com/user-attachments/assets/b4246651-f827-45fc-ac3b-fb6301fd3616)
 
+#### 1.2.2. Insight
+
+| STT | BIỂU ĐỒ | INSIGHT | DƯỚI 30T | TỪ TRÊN 30T |
+| :--- | :--- | :--- | :---: | :---: |
+| 1 | [1] Biểu đồ thời gian làm việc tại từng đơn vị | Xu hướng thời gian làm việc tại một nơi tăng dần từ 2022 - 2026 | | |
+| 2 | [2] Biểu đồ công việc được thực hiện tại từng đơn vị | Xu hướng tìm kiếm nơi có thể học được và trau dồi kỹ năng chuyên môn | X | |
+| 3 | [2] Biểu đồ công việc được thực hiện tại từng đơn vị | 1. Công ty Cổ phần: Có lúc nhiều việc, sẽ có lúc chill chill nên thời gian chill chill này mình có thể học thêm một vài kỹ năng khác. <br> 2. Công ty trực thuộc Tập đoàn/Tổng công ty: Luôn luôn trong trạng thái làm không hết việc, công việc thì lặp đi lặp lại một kiểu. <br> :point_right: Khả năng mở rộng kiến thức ở Công ty Cổ phần nhiều hơn Công ty trực thuộc Tập đoàn/Tổng công ty. | X | |
+| 4 | [2] Biểu đồ công việc được thực hiện tại từng đơn vị | 1. Công ty Cổ phần: Làm việc nhóm nhiều, một dự án có thể có nhiều ITBA, nhiều ý kiến và không bao hết được toàn bộ thông tin dự án vì mỗi người làm một phần. <br> 2. Công ty trực thuộc Tập đoàn/Tổng công ty: Làm việc độc lập nhiều, một dự án chỉ có 1 ITBA, nên hầu như những thay đổi của dự án đều có thể nắm bắt được. <br> :point_right: Khả năng đưa ra giải pháp, sáng kiến của bản thân ở Công ty trực thuộc Tập đoàn/Tổng công ty cao hơn Công ty Cổ phần. | X | X |
+| 5 | [3] Biểu đồ khía cạnh khác tại từng đơn vị | 1. Công ty Cổ phần: Phúc lợi và chế độ cơ bản, một vài nơi không rõ ràng và minh bạch lắm. <br> 2. Công ty trực thuộc Tập đoàn/Tổng công ty: Phúc lợi và chế độ hơn một chút, khá là rõ ràng còn minh bạch thì cũng không chắc lắm. <br> :point_right: Khả năng phúc lợi và chế độ thì Công ty trực thuộc Tập đoàn/Tổng công ty sẽ hơn một chút so với Công ty Cổ phần (hoặc do bản thân đen chưa vào Công ty Cổ phần có chế độ tốt @@) | | X |
+
+:bulb: Kết luận lại thì CÒN TRẺ nên chọn nơi để trau dồi và mở rộng kiến thức, tránh kiến thức đi lệch.
+
 ## 2. Create Dashboard
+
+[REASON-FOR-LEAVING.pbix](https://github.com/dtkimn/portfolio/blob/main/research/dashboard/reasonforleaving/REASON-FOR-LEAVING.pbix)
 
 ### 2.1. Treemap - Thời gian làm việc tại từng đơn vị
 
