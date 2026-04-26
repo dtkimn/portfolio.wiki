@@ -30,7 +30,7 @@ BI tool - Microsoft Power BI.
 
 #### 1.2.1. ERD
 
-![image](https://github.com/user-attachments/assets/3a1102a0-205e-4de4-9f6b-70c0f766cafe)
+![image](https://github.com/user-attachments/assets/a289b83b-270a-4e66-b956-1025655dad78)
 
 #### 1.2.2. Data
 
