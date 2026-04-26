@@ -428,11 +428,13 @@ SUM(
 IFNULL([TOTAL_SUCCESSFUL_CHECKS] / NULLIF([TOTAL_CHECKS], 0), 0)
 ```
 
-:star: **Bước 5**: Tạo “Paramater” KPI.
+:star: **Bước 5**: Tạo “Paramater” KPI và TARGET.
 
 ![image](https://github.com/user-attachments/assets/9a14022b-a54e-494a-b01c-2ba0cd652be4)
 
 ![image](https://github.com/user-attachments/assets/0ba5203d-a099-4e17-a5d9-6df76c5eccfd)
+
+![image](https://github.com/user-attachments/assets/792d3f29-7ce2-4160-b34a-b86ec1fa48d7)
 
 :star: **Bước 6**: Tạo “Callculated Field” 01_ACHIVED_20.
 
