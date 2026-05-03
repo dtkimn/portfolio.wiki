@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/26ffe4ae-2675-4d4d-b3d1-fb7c39f2df3f)
+![image](https://github.com/user-attachments/assets/acd5af7b-9aa4-45b3-9578-af127c75e5d2)
 
 # DATA QUALITY
 
