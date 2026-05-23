@@ -4,7 +4,7 @@
 ## 1. Bài toán
 Bảng `portfolio` - dữ liệu về các dự án đã tham gia.
 | FULL_NAME | TIMELINE | COMPANY | PROJECT | START_DATE | END_DATE |
-| :--- | ---: | :--- | :--- | :--- | :--- |
+| :--- | :---: | :--- | :--- | :--- | :--- |
 | 🗝️ ||🗝️|🗝️|||
 | Đoàn Thị Kim Nhung | 2026 | NGV | DG & BI PORTAL - OS MBAMC | 2025-01-01 | 2026-02-28 |
 | Đoàn Thị Kim Nhung | 2025 | NGV | SCS PHASE 1 (HRM) - OS MBAMC | 2025-09-01 | 2025-10-31 |
