@@ -1,6 +1,6 @@
 ![image](https://github.com/user-attachments/assets/2289842c-640a-48e7-b163-af3cd32b96aa)
 
-# QUY TRÌNH TẠO DATABASE (ORACLE) CƠ BẢN CHUẨN 3NF
+# TẠO DATABASE (ORACLE) CƠ BẢN CHUẨN 3NF
 ## 1. Bài toán
 Bảng `portfolio` - dữ liệu về các dự án đã tham gia.
 | FULL_NAME | TIMELINE | COMPANY | PROJECT | START_DATE | END_DATE |
