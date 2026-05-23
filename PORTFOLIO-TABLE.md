@@ -1887,4 +1887,4 @@ Chú ý: Không nhất thiết là phải có đủ các thông tin trên.
 
 **Ví dụ:** Tại thực thể `portfolio`, trừ Thuộc tính khóa là **ID_CRD** thì các thuộc tính còn lại đều mô tả Nhân viên.
 
-![Image](https://github.com/user-attachments/assets/9971fee0-7082-4c1c-8f70-b063e39439ae)
+![Image](https://github.com/user-attachments/assets/9af70c2b-5a31-4a39-b003-43d6b9eb732b)
