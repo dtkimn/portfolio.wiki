@@ -353,35 +353,35 @@ Có thể thêm *Surrogate Key* là thuộc tính **ID** chạy tự động the
 
 #### 4.2.2. ERD logic
 
-![Image](https://github.com/user-attachments/assets/b732a97e-71e1-4787-ab0f-b7630f119a2f)
+![Image](https://github.com/user-attachments/assets/1aec09e7-6eb3-4561-a6bd-49c09259b068)
 
 Thực thể **PORTFOLIO**
 
-![Image](https://github.com/user-attachments/assets/cb07215f-43d3-45b5-98a4-a7d1180fa933)
+![Image](https://github.com/user-attachments/assets/5fc40cd6-bdb9-442c-adb2-e63ecea790f5)
 
 Thực thể **COMPANIES**
 
-![Image](https://github.com/user-attachments/assets/f5c2729c-8e37-4490-9535-f50592fd1339)
+![Image](https://github.com/user-attachments/assets/e5d7266b-e718-4a48-a855-e70b33ce518b)
 
 Thực thể **PROJECTS**
 
-![Image](https://github.com/user-attachments/assets/4aacbb42-ae3b-4ed2-a842-a10ba1cd9953)
+![Image](https://github.com/user-attachments/assets/ded37f21-82e6-4638-bbb2-c2b07152bd66)
 
 Thực thể **CUSTOMERS**
 
-![Image](https://github.com/user-attachments/assets/a102051a-0491-4c49-a255-e25019110a77)
+![Image](https://github.com/user-attachments/assets/042ce73b-253d-4ad0-977f-aae292e5ce5c)
 
 Thực thể **REFERENCE_DATA_TYPE**
 
-![Image](https://github.com/user-attachments/assets/4cabb235-2451-4883-b67f-d9fe817968c9)
+![Image](https://github.com/user-attachments/assets/398223b3-8203-457e-8327-80845732987f)
 
 Thực thể **REFERENCE_DATA_DETAIL**
 
-![Image](https://github.com/user-attachments/assets/51f0e725-198d-4ca6-9148-eca463dd7d4b)
+![Image](https://github.com/user-attachments/assets/55936b9c-4dec-4d52-997d-1b493ec22a57)
 
 **Mối quan hệ giữa các thực thể**
 
-![Image](https://github.com/user-attachments/assets/f96f2e39-04cb-4043-a279-904cb6700525)
+![Image](https://github.com/user-attachments/assets/203eebc2-9ccf-44fa-9f05-2d1e21f7103a)
 
 #### 4.2.1. ERD vật lý
 ![Image](https://github.com/user-attachments/assets/885e083a-28d0-4543-8a43-e9d4aeaf9069)
@@ -1155,7 +1155,7 @@ ORDER BY TIMELINE DESC, START_DATE DESC, END_DATE DESC;
 # PHỤ LỤC
 ## 1. Data Governance
 
-![Image](https://github.com/user-attachments/assets/910f37ff-2877-4b3c-b1bf-08c33d6ffa07)
+![Image](https://github.com/user-attachments/assets/94049ce0-fc63-4de5-9426-6be386a0e86b)
 
 ### 1.1. Data Modeling & Design
 #### 1.1.1. Data Model Components
@@ -1815,7 +1815,7 @@ Chú ý: Không nhất thiết là phải có đủ các thông tin trên.
 
 **Ví dụ:** Tại thực thể `portfolio` có thuộc tính **ID_CRD**, **PHN_NUM**, **EMAIL** và **AGE** là những thuộc tính không thể tách nhỏ được. Thật ra **ID_CRD** có thể tách nhỏ được nhưng là khóa thì không nên tách nhỏ, **DESCRIP** có thể tách nhỏ được vì tại đây có thể viết gì cũng được.
 
-![Image](https://github.com/user-attachments/assets/854cd474-44d1-4a49-b7a3-542e90753d34)
+![Image](https://github.com/user-attachments/assets/803a00cc-f80c-4485-afd9-cfff50381e76)
 
 ### 3.2. Composite Attribute
 - Composite Attribute là Thuộc tính phức.
@@ -1823,7 +1823,7 @@ Chú ý: Không nhất thiết là phải có đủ các thông tin trên.
 
 **Ví dụ:** Tại thực thể `portfolio` có thuộc tính **FUL_NM**, **DOB**, **CONTACT_INFO**, **PERMANENTADDR**, **TEMPORORYADDR**, **CURRENTADDR** và **DESCRIP** là những thuộc tính có thể tách nhỏ được.
 
-![Image](https://github.com/user-attachments/assets/d831bc7d-75b5-422c-8661-c0ace009f574)
+![Image](https://github.com/user-attachments/assets/e7f1ac03-f16c-4a50-acfc-38aa8037ffa8)
 
 ### 3.3. Single-Valued Attribute
 - Single-Valued Attribute là Thuộc tính đơn trị (1 giá trị).
@@ -1831,7 +1831,7 @@ Chú ý: Không nhất thiết là phải có đủ các thông tin trên.
 
 **Ví dụ:** Tại thực thể `portfolio` có thuộc tính **ID_CRD**, **FUL_NM**, **DOB**, **AGE** và **DESCRIP** là những thuộc tính chỉ nhận một giá trị duy nhất cho mỗi thực thể.
 
-![Image](https://github.com/user-attachments/assets/1e212751-5353-4600-adb7-4155a8158ba7)
+![Image](https://github.com/user-attachments/assets/cc6aaaad-5cde-4a4d-9faf-4d5e4b3063dd)
 
 ### 3.4. Multi-Valued Attribute
 - Multi-Valued Attribute là Thuộc tính đa trị (nhiều giá trị).
@@ -1839,7 +1839,7 @@ Chú ý: Không nhất thiết là phải có đủ các thông tin trên.
 
 **Ví dụ:** Tại thực thể `portfolio` có thuộc tính **PHN_NUM**, **EMAIL** và **ADDR** là những thuộc tính có thể nhận nhiều giá trị cho mỗi thực thể.
 
-![Image](https://github.com/user-attachments/assets/a5014b12-a6d2-4e2b-8f30-5363ffb15c64)
+![Image](https://github.com/user-attachments/assets/96e6154d-1938-43f4-9185-eedc5ec75590)
 
 ### 3.5. Derived Attribute
 - Derived Attribute là Thuộc tính dẫn xuất.
@@ -1847,7 +1847,7 @@ Chú ý: Không nhất thiết là phải có đủ các thông tin trên.
 
 **Ví dụ:** Tại thực thể `portfolio` có thuộc tính **AGE** được suy ra từ thuộc tính **DOB**.
 
-![Image](https://github.com/user-attachments/assets/9bae8249-f2c8-4d25-8f3c-2a8e79e1a989)
+![Image](https://github.com/user-attachments/assets/d63585ca-b149-42cc-9c12-6e24bf4dcf3b)
 
 ### 3.6. Complex Attribute
 - Complex Attribute là Thuộc tính phức tạp.
@@ -1855,15 +1855,15 @@ Chú ý: Không nhất thiết là phải có đủ các thông tin trên.
 
 **Ví dụ:** Tại thực thể `portfolio` có thuộc tính **CONTACT_INFO** được ghép từ thuộc tính **ADDRESS** - Thuộc tính phức và thuộc tính **EMAIL** - Thuộc tính đa trị.
 
-![Image](https://github.com/user-attachments/assets/9680758e-9e37-439d-9e73-2a0ee7fcb43d)
+![Image](https://github.com/user-attachments/assets/c452ab80-ee4b-445e-b9d8-857d9eb3260e)
 
 ### 3.7. Stored Attribute
 - Stored Attribute là Thuộc tính lưu trữ.
 - Thuộc tính được lưu trữ trong cơ sở dữ liệu.
 
-**Ví dụ:** Tại thực thể `portfolio` thì thuộc tính **ID_CRD**, *FUL_NM*, **DOB**, **PHN_NUM**, **EMAIL** và **ADDRESS** được lưu trữ trong cơ sở dữ liệu.
+**Ví dụ:** Tại thực thể `portfolio` thì thuộc tính **ID_CRD**, **FUL_NM**, **DOB**, **PHN_NUM**, **EMAIL**, **ADDRESS** và **DESCRIP** được lưu trữ trong cơ sở dữ liệu.
 
-![Image](https://github.com/user-attachments/assets/8526a8eb-c345-47e3-8ee0-d933c3e29048)
+![Image](https://github.com/user-attachments/assets/41d1f368-aebb-4107-89a1-e957679bf3f9)
 
 ### 3.8. Key Attribute
 - Key Attribute là Thuộc tính khóa.
@@ -1871,7 +1871,7 @@ Chú ý: Không nhất thiết là phải có đủ các thông tin trên.
 
 **Ví dụ:** Tại thực thể `portfolio` có thuộc tính **ID_CRD** xác định duy nhất một Nhân viên trong tập Nhân viên.
 
-![Image](https://github.com/user-attachments/assets/566f49bf-7eec-4e83-b310-9b818ecd630e)
+![Image](https://github.com/user-attachments/assets/21bc90fd-0680-4f2b-baf9-e33b6c2eb437)
 
 ### 3.9. Null Attribute
 - Null Attribute là Thuộc tính rỗng.
@@ -1879,7 +1879,7 @@ Chú ý: Không nhất thiết là phải có đủ các thông tin trên.
 
 **Ví dụ:** Tại thực thể `portfolio` có thuộc tính **DESCRIP** là mô tả Nhân viên, có thể điền hoặc không điền gì.
 
-![Image](https://github.com/user-attachments/assets/0107afee-20c2-44ff-8b45-c48fd62be110)
+![Image](https://github.com/user-attachments/assets/67ab087a-35e6-4290-b3e7-656927a42153)
 
 ### 3.10. Descriptive Attribute
 - Descriptive Attribute là Thuộc tính mô tả.
