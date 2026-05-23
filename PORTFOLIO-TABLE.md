@@ -384,7 +384,7 @@ Thực thể **REFERENCE_DATA_DETAIL**
 ![Image](https://github.com/user-attachments/assets/f96f2e39-04cb-4043-a279-904cb6700525)
 
 #### 4.2.1. ERD vật lý
-![Image](https://github.com/user-attachments/assets/3552a771-226d-40d4-9f96-c2102c95241d)
+![Image](https://github.com/user-attachments/assets/885e083a-28d0-4543-8a43-e9d4aeaf9069)
 
 #### 4.2.2. Diễn giải
 Chú ý: Ví dụ này sẽ làm theo lý thuyết, còn trong thực tế các bảng sẽ được thiết kế để phù hợp với từng hệ thống.
@@ -409,7 +409,7 @@ Chú ý: Ví dụ này sẽ làm theo lý thuyết, còn trong thực tế các 
 
 Khi xuất hiện mối quan hệ N-N, thì sẽ sinh ra 1 bảng trung gian giữa 2 bảng này là `companies_portfolio`.
 
-![Image](https://github.com/user-attachments/assets/27448a5e-3ffa-44bc-89f5-16d4c453be11)
+![Image](https://github.com/user-attachments/assets/e11371fc-d743-4ab2-a151-7d0adc7d892a)
 
 :star: `companies` - `projects`
 
@@ -455,7 +455,7 @@ Như vậy, bộ 3 [Công ty], [Nhân viên] và [Dự án] có mối quan hệ 
 
 Mối quan hệ đều là N-N nên bảng trung gian gộp vào bảng `companies_portfolio`.
 
-![Image](https://github.com/user-attachments/assets/3df0c715-6404-4ee2-a97e-30fb0c68d591)
+![Image](https://github.com/user-attachments/assets/18cbd5d4-5293-49ce-8aeb-6c9d3bd26fed)
 
 :star: `companies` - `customers`
 
@@ -479,7 +479,7 @@ Mối quan hệ đều là N-N nên bảng trung gian gộp vào bảng `compani
 
 Khi xuất hiện mối quan hệ N-N, thì sẽ sinh ra 1 bảng trung gian giữa 2 bảng này là `companies_customers`.
 
-![Image](https://github.com/user-attachments/assets/eb4b8e76-510e-4c4a-a4ff-fbe46ac70a84)
+![Image](https://github.com/user-attachments/assets/1d340a9a-eb59-40cc-b688-1d475890648e)
 
 :star: `companies` - `projects`
 
@@ -525,7 +525,7 @@ Như vậy, bộ 3 [Công ty], [Khách hàng] và [Dự án] có mối quan hệ
 
 Mối quan hệ đều là N-N nên bảng trung gian gộp vào bảng `companies_customers`.
 
-![Image](https://github.com/user-attachments/assets/e166eee8-afd8-4d13-8324-ff5e11df7335)
+![Image](https://github.com/user-attachments/assets/6303b36b-8f74-4a16-8ef5-bf5471395b7d)
 
 :star: `reference_data_type` - `reference_data_detail`
 
@@ -545,7 +545,7 @@ Mối quan hệ đều là N-N nên bảng trung gian gộp vào bảng `compani
 
 **Kết luận:** `reference_data_type` - `reference_data_detail` có mối quan hệ 1-0/N.
 
-![Image](https://github.com/user-attachments/assets/e9236c3b-42a9-45e2-b3c8-7966ebbbeacd)
+![Image](https://github.com/user-attachments/assets/26ef8440-e71d-41ed-995b-c878876d3d69)
 
 ## 5. Tạo Database Oracle
 ### 5.1. portfolio
@@ -560,7 +560,7 @@ CREATE TABLE PORTFOLIO (
     ADDR        VARCHAR2(256 CHAR) NOT NULL
 );
 ```
-![Image](https://github.com/user-attachments/assets/b217ecd3-6804-4424-a077-f6692c7ccae8)
+![Image](https://github.com/user-attachments/assets/2e0027a4-0371-4cb0-8e39-c30ed211a8fb)
 
 #### 5.1.2. INSERT INTO
 ```sql
@@ -581,7 +581,7 @@ VALUES ('022105112233', N'Phạm Ngọc Anh', TO_DATE('1998-07-28','YYYY-MM-DD')
 
 COMMIT;
 ```
-![Image](https://github.com/user-attachments/assets/d6d20a76-0124-4467-98c2-246e779147ab)
+![Image](https://github.com/user-attachments/assets/24ba65e1-509e-4aaf-8717-c114cf89ea00)
 
 ### 5.2. companies
 #### 5.2.1. CREATE TABLE
@@ -601,7 +601,7 @@ CREATE TABLE COMPANIES (
     CONSTRAINT CHECK_STS_CO CHECK (STS IN ('ACTIVE', 'INACTIVE'))
 );
 ```
-![Image](https://github.com/user-attachments/assets/e11a2645-4b64-4ec9-aca8-f573479e9a46)
+![Image](https://github.com/user-attachments/assets/d55fccdd-b38d-4ff1-85f0-9a78ced43cdf)
 
 #### 5.2.2. INSERT INTO
 ```sql
@@ -634,9 +634,9 @@ VALUES ('0100283873', 'MB', N'Ngân hàng Thương mại cổ phần Quân độ
 
 COMMIT;
 ```
-![Image](https://github.com/user-attachments/assets/83d75e63-a46e-41e4-99f9-e49684b8f33b)
+![Image](https://github.com/user-attachments/assets/40d3b660-1926-4131-9b70-a6ad22d2eaf8)
 
-![Image](https://github.com/user-attachments/assets/ff5146cb-1b00-46ba-a498-500e144adbdf)
+![Image](https://github.com/user-attachments/assets/eb246940-dfa4-47eb-8984-bb1123562f81)
 
 ### 5.3. projects
 #### 5.3.1. CREATE TABLE
@@ -650,7 +650,7 @@ CREATE TABLE PROJECTS (
     BIZ_TYP     VARCHAR2(16 CHAR) NOT NULL
 );
 ```
-![Image](https://github.com/user-attachments/assets/219be2b0-43fd-4cfd-a9b9-5cd5b8ae7c3b)
+![Image](https://github.com/user-attachments/assets/9f56c4f3-9649-4aaa-b32e-e55acd92f813)
 
 #### 5.3.2. CREATE SEQUENCE
 
@@ -663,7 +663,7 @@ INCREMENT BY 1
 NOCACHE
 NOCYCLE;
 ```
-![Image](https://github.com/user-attachments/assets/e90030ff-7a07-4671-997e-2c460c7a423f)
+![Image](https://github.com/user-attachments/assets/5fa8c097-2661-46c9-b62a-332e431af625)
 
 #### 5.3.3. CREATE TRIGGER
 
@@ -682,9 +682,7 @@ BEGIN
 END;
 /
 ```
-![Image](https://github.com/user-attachments/assets/e6977663-00e5-4d08-b178-22bd2e4757d8)
-
-![Image](https://github.com/user-attachments/assets/8a645047-5914-4149-8b47-7734e3fd0a8a)
+![Image](https://github.com/user-attachments/assets/d2cd4ab9-2234-4663-826e-93b86b3b71d2)
 
 #### 5.3.4. INSERT INTO
 ```sql
@@ -726,7 +724,7 @@ VALUES ('DG_BI_PORTAL',N'Công cụ quản trị dữ liệu và khai thác báo
 
 COMMIT;
 ```
-![Image](https://github.com/user-attachments/assets/f59331bf-3e31-4b67-8414-e5c4ec2e4cd9)
+![Image](https://github.com/user-attachments/assets/3e480d42-0c41-485c-b3e5-546b835b5653)
 
 ### 5.4. customers
 #### 5.4.1. CREATE TABLE
@@ -746,7 +744,7 @@ CREATE TABLE CUSTOMERS (
     CONSTRAINT CHECK_STS_CUS CHECK (STS IN ('ACTIVE', 'INACTIVE'))
 );
 ```
-![Image](https://github.com/user-attachments/assets/5f60c595-f139-4e18-9919-4125835359ad)
+![Image](https://github.com/user-attachments/assets/da388ad0-3d43-44fc-afcb-8113931d13c0)
 
 #### 5.4.2. INSERT INTO
 ```sql
@@ -758,9 +756,10 @@ VALUES ('0105281799', 'MBAMC', N'Công ty TNHH Quản lý nợ và Khai thác t�
 
 COMMIT;
 ```
-![Image](https://github.com/user-attachments/assets/24453349-2e99-404c-9d96-82329db884bc)
 
-![Image](https://github.com/user-attachments/assets/51cd7233-b293-4503-9ad7-68f718e4806c)
+![Image](https://github.com/user-attachments/assets/633e4045-b03b-4bb0-b9a9-17d49a89064a)
+
+![Image](https://github.com/user-attachments/assets/e219a56e-8420-48ad-939c-fe84fe53c040)
 
 ### 5.5. reference_data_type
 #### 5.5.1. CREATE TABLE
@@ -771,7 +770,7 @@ CREATE TABLE REFERENCE_DATA_TYPE (
     DESCRIP             VARCHAR2(512 CHAR)
 );
 ```
-![Image](https://github.com/user-attachments/assets/38396996-7f02-4c4d-8d6b-dd78b9e12396)
+![Image](https://github.com/user-attachments/assets/0088e917-2539-4a0a-ad90-06a9f8cb5fd4)
 
 #### 5.5.2. CREATE SEQUENCE
 
@@ -784,7 +783,7 @@ INCREMENT BY 1
 NOCACHE
 NOCYCLE;
 ```
-![Image](https://github.com/user-attachments/assets/0cab4b4c-ad73-42cd-aee6-4facb3251201)
+![Image](https://github.com/user-attachments/assets/0a8b6385-26d8-4013-82f4-87cceaff98e7)
 
 #### 5.5.3. CREATE TRIGGER
 
@@ -803,9 +802,8 @@ BEGIN
 END;
 /
 ```
-![Image](https://github.com/user-attachments/assets/8f38a1c9-7e93-4cac-ae58-56c40b31ce27)
 
-![Image](https://github.com/user-attachments/assets/003a7b25-a6fc-4fc8-ba4e-a2c876eda412)
+![Image](https://github.com/user-attachments/assets/550229ee-8305-421f-ad76-3879422d1424)
 
 #### 5.5.4. INSERT INTO
 ```sql
@@ -823,7 +821,7 @@ VALUES ('Legal Entity Type', N'Loại hình pháp lý');
     
 COMMIT;
 ```
-![Image](https://github.com/user-attachments/assets/51d8e291-e79c-456a-a2d5-db8d8ebf9318)
+![Image](https://github.com/user-attachments/assets/8dbc72b2-5a82-4728-88d7-497e65a87320)
 
 ### 5.6. reference_data_detail
 #### 5.6.1. CREATE TABLE
@@ -835,7 +833,7 @@ CREATE TABLE REFERENCE_DATA_DETAIL (
     DESCRIP             VARCHAR2(512 CHAR)
 );
 ```
-![Image](https://github.com/user-attachments/assets/e842b9e8-0dcf-4ce3-ae99-cecc4fe93558)
+![Image](https://github.com/user-attachments/assets/79072d8e-cffa-43e7-b51f-b9d673f8d521)
 
 #### 5.6.2. CREATE TABLE (SEQUENCE)
 
@@ -847,9 +845,9 @@ CREATE TABLE REF_DATA_COUNTER (
     CUR_NO           NUMBER NOT NULL
 );
 ```
-![Image](https://github.com/user-attachments/assets/bd9c2c25-d5f8-43a2-8658-7a3e48cfc4e6)
+![Image](https://github.com/user-attachments/assets/ca4f2860-e065-4a3b-9c5e-fb83e7eee576)
 
-![Image](https://github.com/user-attachments/assets/c230525f-d44e-416c-96a8-ad11a5abe296)
+![Image](https://github.com/user-attachments/assets/d399a3de-b411-4a3e-b3f6-3ca28c26ecc4)
 
 #### 5.6.3. CREATE TRIGGER
 ```sql
@@ -887,9 +885,7 @@ EXCEPTION
 END;
 /
 ```
-![Image](https://github.com/user-attachments/assets/98afeca8-2828-49e4-b112-b699bd2d8fd2)
-
-![Image](https://github.com/user-attachments/assets/dbd67164-5d26-4ad5-ac03-d260ba4dfe1a)
+![Image](https://github.com/user-attachments/assets/db7c40da-4368-4c90-af32-f3adf2a21e6c)
 
 #### 5.6.4. INSERT INTO
 ```sql
@@ -963,7 +959,7 @@ VALUES ('REF00001', N'OTHER', N'Loại nghiệp vụ khác');
     
 COMMIT;
 ```
-![Image](https://github.com/user-attachments/assets/98d7f849-1b25-4bdf-ae8e-7d225231e228)
+![Image](https://github.com/user-attachments/assets/8b85aa56-6f7c-4f36-8141-86ba8ae5a674)
 
 ### 5.7. companies_portfolio
 #### 5.7.1. CREATE TABLE
@@ -976,7 +972,7 @@ CREATE TABLE COMPANIES_PORTFOLIO (
     END_DT      DATE
 );
 ```
-![Image](https://github.com/user-attachments/assets/9aeb69a6-8c5b-4014-80e8-f0968bb3418e)
+![Image](https://github.com/user-attachments/assets/c7bd9a02-c574-4b49-b317-d50e1040ca5a)
 
 #### 5.7.2. INSERT INTO
 ```sql
@@ -1018,7 +1014,7 @@ VALUES ('0108345031', '001199456789', 'PRJ00001', TO_DATE('2021-06-10','YYYY-MM-
 
 COMMIT;
 ```
-![Image](https://github.com/user-attachments/assets/7f4f6205-7ac0-40a7-ad34-64d45b851039)
+![Image](https://github.com/user-attachments/assets/9ad10120-921b-4194-9ca8-15e6e98e2130)
 
 ### 5.8. companies_customers
 #### 5.8.1. CREATE TABLE
@@ -1031,7 +1027,7 @@ CREATE TABLE COMPANIES_CUSTOMERS (
     END_DT      DATE
 );
 ```
-![Image](https://github.com/user-attachments/assets/cd54b4db-db4c-41e8-9e73-1335167cd16d)
+![Image](https://github.com/user-attachments/assets/7b493204-9bd6-48e9-972a-7538405b60a5)
 
 #### 5.8.2. INSERT INTO
 ```sql
@@ -1049,7 +1045,7 @@ VALUES ('0102730407', '0105281799', 'PRJ00009', TO_DATE('2024-01-01','YYYY-MM-DD
 
 COMMIT;
 ```
-![Image](https://github.com/user-attachments/assets/f7571f51-2676-4295-bd91-a3dbdf706bda)
+![Image](https://github.com/user-attachments/assets/4f6cdbb1-8a99-4428-9f07-60d6e8e24560)
 
 Chú ý: Khi tạo bảng như này sẽ còn rất nhiều trường hợp có thể Insert dữ liệu sai, nên sẽ có phần *Data Quality* - nằm trong *Data Governance* để kiểm soát được các thông tin này.
 
@@ -1079,9 +1075,7 @@ LEFT JOIN REFERENCE_DATA_DETAIL T8 ON T4.SYS_TYP = T8.REF_DATA_ID
 LEFT JOIN REFERENCE_DATA_DETAIL T9 ON T4.BIZ_TYP = T9.REF_DATA_ID
 ORDER BY TIMELINE DESC, START_DATE DESC, END_DATE DESC;
 ```
-![Image](https://github.com/user-attachments/assets/69afc25d-3a52-4997-a4d4-a5b93d4a1251)
-
-![Image](https://github.com/user-attachments/assets/55620042-39ae-480f-ac97-f03948c6c213)
+![Image](https://github.com/user-attachments/assets/31737dc2-bb54-4101-b4b2-d9275623dcc5)
 
 ## 6.2. SELECT PostgreSQL
 ```sql
