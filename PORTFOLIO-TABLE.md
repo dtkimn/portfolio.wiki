@@ -1583,7 +1583,7 @@ Data Model Components - Attribute - Identifiers - Function-type Keys - Alternate
 | 4 | Compound Key | X | | 1/N | | Xác định duy nhất 1 thể hiện của thực thể | Về mặt lý thuyết |
 | 5 | Composite Key | X | | 1/N | | Xác định duy nhất 1 thể hiện của thực thể | Compound Key + Simple Key/Compound Key/Non-Key Attribute |
 | 6 | Candidate Key | X | | 1/N | | Xác định duy nhất 1 thể hiện của thực thể | Business Key/Natural Key |
-| 7 | Primary Key | X | | 1/N | | Xác định duy nhất 1 thể hiện của thực thể | Chọn từ Candidate Key |
+| 7 | Primary Key | X | | 1 | | Xác định duy nhất 1 thể hiện của thực thể | Chọn từ Candidate Key |
 | 8 | Alternate Key | X | | 1/N | | Xác định duy nhất 1 thể hiện của thực thể | Chọn từ Candidate Key nhưng không được chọn làm Primary Key |
 
 #### 1.1.2. Normalization
