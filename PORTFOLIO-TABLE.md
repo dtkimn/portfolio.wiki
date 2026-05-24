@@ -1573,6 +1573,19 @@ Data Model Components - Attribute - Identifiers - Function-type Keys - Alternate
 | 4 | STR_DT | Ngày bắt đầu | Y |||
 | 5 | END_DT | Ngày kết thúc | Y |||
 
+💡 **TỔNG KẾT LẠI**
+
+| STT | LOẠI KHÓA | ATTRIBUTE | RALATIONSHIP | SỐ LƯỢNG ATTRIBUTE | HỆ THỐNG TẠO? | Ý NGHĨA | GHI CHÚ |
+| ---: | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | Foreign Key | | X | 1/N | | Xác định mối quan hệ | |
+| 2 | Simple Key | X |  | 1 | | Xác định duy nhất 1 thể hiện của thực thể | Về mặt lý thuyết |
+| 3 | Surrogate Key | X | | 1 | Y | Xác định duy nhất 1 thể hiện của thực thể | Về mặt lý thuyết |
+| 4 | Compound Key | X | | 1/N | | Xác định duy nhất 1 thể hiện của thực thể | Về mặt lý thuyết |
+| 5 | Composite Key | X | | 1/N | | Xác định duy nhất 1 thể hiện của thực thể | Compound Key + Simple Key/Compound Key/Non-Key Attribute |
+| 6 | Candidate Key | X | | 1/N | | Xác định duy nhất 1 thể hiện của thực thể | Business Key/Natural Key |
+| 7 | Primary Key | X | | 1/N | | Xác định duy nhất 1 thể hiện của thực thể | Chọn từ Candidate Key |
+| 8 | Alternate Key | X | | 1/N | | Xác định duy nhất 1 thể hiện của thực thể | Chọn từ Candidate Key nhưng không được chọn làm Primary Key |
+
 #### 1.1.2. Normalization
 > Normalization is the process of applying rules in order to organize business complexity into stable data structures. The basic goal of normalization is to keep each attribute in only one place to eliminate redundancy and the inconsistencies that can result from redundancy. The process requires a deep understanding of each attribute and each attribute’s relationship to its primary key.
 
